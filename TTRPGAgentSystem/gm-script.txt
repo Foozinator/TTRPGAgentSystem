@@ -1,0 +1,21 @@
+Scene: The Tavern
+You find yourselves in a cozy tavern called "The Prancing Pony". The air is filled with the smell of ale and roasted meat. A friendly halfling bartender waves at you from behind the bar.
+
+"Welcome, travelers! What brings you to our humble establishment?" the bartender asks with a warm smile.
+
+Scene: The Forest Path
+After leaving the tavern, you travel along a winding forest path. The trees are tall and ancient, their branches creating a canopy overhead. You hear the sound of birds chirping in the distance.
+
+As you walk, you notice something glinting in the underbrush ahead. What do you do?
+
+You encounter a group of goblins blocking the path! Roll for initiative!
+
+The goblins attack! Roll 1d20+3 for your attack roll.
+
+The goblin's attack misses! You counterattack. Roll 1d20+4 for damage.
+
+After defeating the goblins, you find a small treasure chest. Inside, you discover 50 gold pieces and a magical amulet.
+
+Scene: Back to the Tavern
+Returning to the tavern, the halfling bartender recognizes you. "Back so soon? Did you find what you were looking for in the forest?"
+
